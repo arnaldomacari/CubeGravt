@@ -1,0 +1,140 @@
+CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0)
+
+Preamble
+
+CERN has developed this licence to promote collaboration among hardware
+designers and to provide a legal tool that supports the freedom to use,
+study, modify, share, and manufacture hardware while preserving an open
+hardware commons. The CERN-OHL-S is a Strongly Reciprocal licence: if you
+make and distribute products or modified designs, you must release the
+Complete Source of your modifications under the same terms so that everyone
+can benefit from improvements. By exercising any rights under this licence,
+you accept its terms.
+
+1 Definitions
+
+1.1 "Licence" means this CERN Open Hardware Licence Version 2 - Strongly
+Reciprocal.
+
+1.2 "Source" means information such as design materials, schematics, models,
+scripts, simulation files, bills of materials, software source code, and any
+other data necessary to study, modify, make, or test the Product.
+
+1.3 "Complete Source" means the Source of the Licensed Material, including
+any Modifications, necessary for independent production, verification, or
+maintenance of the Product, and in a form suitable for making further
+Modifications.
+
+1.4 "Product" means any device, physical object, or part thereof which is
+made using the Licensed Material or its Modifications.
+
+1.5 "Licensed Material" means the intellectual property that the Licensor
+licenses under this Licence, including any Source released under CERN-OHL-S.
+
+1.6 "Modification" means a change to the Licensed Material that makes it
+different from the original, including alterations, additions, deletions, or
+adaptations. Digital representations of physical Products are Modifications.
+
+1.7 "Licence Documentation Location" means a place (for example a URL or
+repository path) where the Licensor notifies the public that the Licensed
+Material is subject to this Licence and where the Complete Source can be
+found.
+
+1.8 "You" means any person exercising rights under this Licence.
+
+2 Grant and Conditions
+
+2.1 Subject to the conditions in this Licence, the Licensor grants You a
+worldwide, royalty-free, non-exclusive licence to use, reproduce, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Licensed
+Material and to permit persons to whom the Licensed Material is furnished to
+do so, subject to the following conditions:
+
+2.2 You may make Products or modify the Licensed Material for Your own use
+without any obligation to communicate your Modifications, provided you do
+not convey Products or make the Modifications available to third parties.
+
+2.3 If You convey a Product or make the Licensed Material or Modifications
+available to third parties, You must:
+
+(a) provide sufficient information to enable those third parties to obtain
+the Complete Source from the Licence Documentation Location, and
+
+(b) release the Complete Source of your Modifications under this Licence via
+the Licence Documentation Location, within a reasonable time and at no
+charge. Binary or compiled formats alone do not satisfy this condition.
+
+2.4 You must keep intact all copyright, patent, or trademark notices and
+disclaimers, and ensure that every copy you distribute states that it is
+licensed under CERN-OHL-S and points to the Licence Documentation Location.
+
+3 Patents and Defensive Suspension
+
+3.1 The Licensor grants You a patent licence to make, use, and distribute
+Products or Modifications, but only to the extent that such patent rights
+are held by the Licensor and are necessary to exercise the rights granted
+herein.
+
+3.2 If You institute patent litigation (including counterclaims or cross-
+claims) alleging that the Licensed Material, a Modification, or a Product
+infringes a patent, then Your rights under this Licence automatically
+terminate as of the date such litigation is filed. This termination prevents
+others from being excluded from the commons through patent aggression.
+
+4 Warranty and Liability
+
+4.1 The Licensed Material is provided "as is" and without any express or
+implied warranties, including but not limited to warranties of
+merchantability, fitness for a particular purpose, non-infringement, or the
+absence of latent defects.
+
+4.2 In no event shall the Licensor or any contributor be liable for any
+direct, indirect, incidental, special, exemplary, or consequential damages
+arising in any way out of the use of the Licensed Material or Products,
+even if advised of the possibility of such damage.
+
+5 Acceptance and Termination
+
+5.1 You accept this Licence by using, reproducing, modifying, or conveying
+the Licensed Material or Products. If You do not agree, You must refrain
+from exercising the rights granted herein.
+
+5.2 This Licence shall terminate automatically if You fail to comply with
+its conditions. Upon termination, You must cease all activities requiring
+rights granted under this Licence, but other parties who received the
+Licensed Material from You will retain their rights, provided they remain in
+compliance.
+
+5.3 Termination does not require any judicial action. However, Your rights
+may be reinstated if You remedy the violation within 30 days unless such
+violation is intentional or repeated.
+
+6 Notices
+
+6.1 Each time You convey the Licensed Material or Products, You must provide
+a copy of this Licence or a URL where it can be obtained, along with any
+instructions needed to access the Complete Source.
+
+6.2 You must document any Modifications You make, including a description of
+the changes, the date of the modification, and identifying information for
+the modifier. This log must accompany the Complete Source.
+
+7 Miscellaneous
+
+7.1 This Licence does not grant any rights to use trade names, trademarks,
+service marks, or logos of the Licensor, except as required for reasonable
+and customary use in describing the origin of the Licensed Material.
+
+7.2 Any provision of this Licence that is invalid or unenforceable under
+applicable law shall not affect the validity or enforceability of the
+remaining terms.
+
+7.3 This Licence shall be governed by the laws of the jurisdiction where the
+Licensor resides, excluding conflict-of-law principles that would provide
+for the application of the law of another jurisdiction.
+
+Copyright © 2020 CERN
+
+This licence is published under the Creative Commons Attribution 4.0
+International (CC-BY-4.0) licence. You can find a copy of the CC-BY-4.0
+licence at https://creativecommons.org/licenses/by/4.0/.
